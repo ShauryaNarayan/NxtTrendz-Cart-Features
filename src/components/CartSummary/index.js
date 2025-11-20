@@ -19,9 +19,6 @@ const CartSummary = () => (
             Order Total: <span className="total-price">Rs {totalAmount}/-</span>
           </h1>
           <p className="total-items">{totalItems} Items in cart</p>
-          <button type="button" className="checkout-btn">
-            Checkout
-          </button>
         </div>
       )
     }}

@@ -4,6 +4,7 @@ import CartSummary from '../CartSummary'
 
 import CartContext from '../../context/CartContext'
 import EmptyCartView from '../EmptyCartView'
+import Payment from '../Payment'
 
 import './index.css'
 
@@ -33,6 +34,7 @@ const Cart = () => (
                 </div>
                 <CartListView />
                 <CartSummary />
+                <Payment />
               </div>
             )}
           </div>
